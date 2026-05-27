@@ -1,0 +1,45 @@
+<div class="flex flex-col gap-6">
+  <h2 class="text-xl font-semibold">Notifications</h2>
+
+  <div class="flex flex-col gap-4">
+
+    <div class="flex flex-row items-center justify-between border-b pb-3">
+      <div class="flex flex-col">
+        <span class="font-medium">Email Notifications</span>
+        <span class="text-sm text-gray-500">Receive updates via email</span>
+      </div>
+      <mat-slide-toggle [(ngModel)]="notifications.emailNotifications" />
+    </div>
+
+    <div class="flex flex-row items-center justify-between border-b pb-3">
+      <div class="flex flex-col">
+        <span class="font-medium">New Releases</span>
+        <span class="text-sm text-gray-500">Get notified when new books are added</span>
+      </div>
+      <mat-slide-toggle [(ngModel)]="notifications.newReleases" />
+    </div>
+
+    <div class="flex flex-row items-center justify-between border-b pb-3">
+      <div class="flex flex-col">
+        <span class="font-medium">Recommendations</span>
+        <span class="text-sm text-gray-500">Personalized book suggestions</span>
+      </div>
+      <mat-slide-toggle [(ngModel)]="notifications.recommendations" />
+    </div>
+
+    <div class="flex flex-row items-center justify-between">
+      <div class="flex flex-col">
+        <span class="font-medium">Activity Log</span>
+        <span class="text-sm text-gray-500">Track your reading activity</span>
+      </div>
+      <mat-slide-toggle [(ngModel)]="notifications.activityLog" />
+    </div>
+
+  </div>
+
+  <div class="flex justify-end">
+    <button mat-flat-button color="primary" (click)="onSave()">
+      Save Notifications
+    </button>
+  </div>
+</div>

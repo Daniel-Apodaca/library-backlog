@@ -1,0 +1,34 @@
+<div class="p-8 max-w-2xl mx-auto flex flex-col gap-6">
+  <h1 class="text-2xl font-bold">Settings</h1>
+
+  <mat-tab-group>
+
+    <mat-tab label="Profile">
+      <div class="pt-6">
+        <app-profile-settings
+          [profile]="profile"
+          (profileSaved)="onProfileSaved($event)"
+        />
+      </div>
+    </mat-tab>
+
+    <mat-tab label="Notifications">
+      <div class="pt-6">
+        <app-notification-settings
+          [notifications]="notifications"
+          (notificationsSaved)="onNotificationsSaved($event)"
+        />
+      </div>
+    </mat-tab>
+
+    <mat-tab label="Appearance">
+      <div class="pt-6">
+        <app-appearance-settings
+          [appearance]="appearance"
+          (appearanceSaved)="onAppearanceSaved($event)"
+        />
+      </div>
+    </mat-tab>
+
+  </mat-tab-group>
+</div>

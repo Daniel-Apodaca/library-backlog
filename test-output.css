@@ -1,0 +1,106 @@
+/*! tailwindcss v4.3.0 | MIT License | https://tailwindcss.com */
+@layer properties;
+html {
+  height: 100%;
+}
+body {
+  color-scheme: light;
+  background-color: var(--mat-sys-surface);
+  color: var(--mat-sys-on-surface);
+  font: var(--mat-sys-body-medium);
+  margin: 0;
+  height: 100%;
+}
+.static {
+  position: static;
+}
+.flex {
+  display: flex;
+}
+.h-\[36px\] {
+  height: 36px;
+}
+.h-\[50px\] {
+  height: 50px;
+}
+.h-\[64px\] {
+  height: 64px;
+}
+.w-1\/3 {
+  width: calc(1 / 3 * 100%);
+}
+.w-\[36px\] {
+  width: 36px;
+}
+.w-full {
+  width: 100%;
+}
+.flex-none {
+  flex: none;
+}
+.grow {
+  flex-grow: 1;
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-row {
+  flex-direction: row;
+}
+.content-center {
+  align-content: center;
+}
+.items-center {
+  align-items: center;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.rounded-full {
+  border-radius: calc(infinity * 1px);
+}
+.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.border-l {
+  border-left-style: var(--tw-border-style);
+  border-left-width: 1px;
+}
+.object-cover {
+  object-fit: cover;
+}
+.px-\[24px\] {
+  padding-inline: 24px;
+}
+.font-stretch-extra-expanded {
+  font-stretch: extra-expanded;
+}
+.outline-\[0px\] {
+  outline-style: var(--tw-outline-style);
+  outline-width: 0px;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-outline-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-border-style: solid;
+      --tw-outline-style: solid;
+    }
+  }
+}
