@@ -7,5 +7,3 @@ export const environment: IEnvironment = {
   apiUrl: 'https://reqres.in/api',
 };
 
-//JOSE DANIEL APODACA RAMIREZ - 23030500 - ACT 4.1
-// GRUPO 09IDSVA
